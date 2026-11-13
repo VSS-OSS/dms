@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DMS.API", "DMS.API\DMS.API.csproj", "{4EA0FC40-5490-4207-848E-5BDA1E244C04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DMS.ApiConsumerManager", "DMS.ApiConsumerManager\DMS.ApiConsumerManager.csproj", "{6B649467-6987-4491-8790-5FC9FFA41107}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DMS.UTILITY", "DMS.UTILITY\DMS.UTILITY.csproj", "{BB326B50-DEEB-4F26-829C-1F22F77DEDF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DMS.GetManager", "DMS.GetManager\DMS.GetManager.csproj", "{663FEB81-0A92-4B88-9892-C0DD7B9AD196}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4EA0FC40-5490-4207-848E-5BDA1E244C04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EA0FC40-5490-4207-848E-5BDA1E244C04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EA0FC40-5490-4207-848E-5BDA1E244C04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EA0FC40-5490-4207-848E-5BDA1E244C04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B649467-6987-4491-8790-5FC9FFA41107}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B649467-6987-4491-8790-5FC9FFA41107}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B649467-6987-4491-8790-5FC9FFA41107}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B649467-6987-4491-8790-5FC9FFA41107}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB326B50-DEEB-4F26-829C-1F22F77DEDF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB326B50-DEEB-4F26-829C-1F22F77DEDF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB326B50-DEEB-4F26-829C-1F22F77DEDF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB326B50-DEEB-4F26-829C-1F22F77DEDF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{663FEB81-0A92-4B88-9892-C0DD7B9AD196}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{663FEB81-0A92-4B88-9892-C0DD7B9AD196}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{663FEB81-0A92-4B88-9892-C0DD7B9AD196}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{663FEB81-0A92-4B88-9892-C0DD7B9AD196}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

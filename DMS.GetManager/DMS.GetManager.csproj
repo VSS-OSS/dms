@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{663FEB81-0A92-4B88-9892-C0DD7B9AD196}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DMS.GetManager</RootNamespace>
+    <AssemblyName>DMS.GetManager</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="IMSys.DbConfig.HIS_RS">
+      <HintPath>..\..\..\RELEASE\IMSys.DbConfig\IMSys.DbConfig.HIS_RS\IMSys.DbConfig.HIS_RS.dll</HintPath>
+    </Reference>
+    <Reference Include="Inventec.Backend.MANAGER">
+      <HintPath>..\..\..\RELEASE\Inventec.Backend\Inventec.Backend.MANAGER\Inventec.Backend.MANAGER.dll</HintPath>
+    </Reference>
+    <Reference Include="Inventec.Common.Adapter">
+      <HintPath>..\..\..\RELEASE\Inventec.Common\Inventec.Common.Adapter\Inventec.Common.Adapter.dll</HintPath>
+    </Reference>
+    <Reference Include="Inventec.Common.DateTime, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\RELEASE\Inventec.Common\Inventec.Common.DateTime\Inventec.Common.DateTime.dll</HintPath>
+    </Reference>
+    <Reference Include="Inventec.Common.Logging">
+      <HintPath>..\..\..\RELEASE\Inventec.Common\Inventec.Common.Logging\Inventec.Common.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Inventec.Common.TypeConvert">
+      <HintPath>..\..\..\RELEASE\Inventec.Common\Inventec.Common.TypeConvert\Inventec.Common.TypeConvert.dll</HintPath>
+    </Reference>
+    <Reference Include="Inventec.Common.WebApiClient">
+      <HintPath>..\..\..\RELEASE\Inventec.Common\Inventec.Common.WebApiClient\Inventec.Common.WebApiClient.dll</HintPath>
+    </Reference>
+    <Reference Include="Inventec.Core">
+      <HintPath>..\..\..\RELEASE\Inventec.Core\Inventec.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="MDB">
+      <HintPath>..\packages\Lib\MDB.dll</HintPath>
+    </Reference>
+    <Reference Include="MedilinkDatabases">
+      <HintPath>..\packages\Lib\MedilinkDatabases.dll</HintPath>
+    </Reference>
+    <Reference Include="MedilinkHL7">
+      <HintPath>..\packages\Lib\MedilinkHL7.dll</HintPath>
+    </Reference>
+    <Reference Include="MOS.EFMODEL">
+      <HintPath>..\..\..\RELEASE\MOS\MOS.EFMODEL.dll</HintPath>
+    </Reference>
+    <Reference Include="MOS.Filter">
+      <HintPath>..\..\..\RELEASE\MOS\MOS.Filter.dll</HintPath>
+    </Reference>
+    <Reference Include="PMS.Access">
+      <HintPath>..\packages\Lib\PMS.Access.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Base\LocalData.cs" />
+    <Compile Include="CdaBO\Get.cs" />
+    <Compile Include="CdaBO\CacLanVaoVien\CacLanVaoVienGetBehavior.cs" />
+    <Compile Include="CdaBO\CacLanVaoVien\CacLanVaoVienGetBehaviorFactory.cs" />
+    <Compile Include="CdaBO\GetCdaBusiness.cs" />
+    <Compile Include="CdaBO\ThongTinBenhNhan\ThongTinBenhNhanGetBehavior.cs" />
+    <Compile Include="CdaBO\ThongTinBenhNhan\ThongTinBenhNhanGetBehaviorFactory.cs" />
+    <Compile Include="CdaBO\TypeCollection.cs" />
+    <Compile Include="HIS\HisAllergenic.cs" />
+    <Compile Include="HIS\HisAllergyCard.cs" />
+    <Compile Include="HIS\HisBranch.cs" />
+    <Compile Include="HIS\HisDepartment.cs" />
+    <Compile Include="HIS\HisDhst.cs" />
+    <Compile Include="HIS\HisEkipUser.cs" />
+    <Compile Include="HIS\HisPatient.cs" />
+    <Compile Include="HIS\HisRoom.cs" />
+    <Compile Include="HIS\HisSereServ.cs" />
+    <Compile Include="HIS\HisSereServPttt.cs" />
+    <Compile Include="HIS\HisSereServTein.cs" />
+    <Compile Include="HIS\HisServiceReq.cs" />
+    <Compile Include="HIS\HisTreatment.cs" />
+    <Compile Include="IGet.cs" />
+    <Compile Include="Manager\CDAGetManager.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DMS.ApiConsumerManager\DMS.ApiConsumerManager.csproj">
+      <Project>{6b649467-6987-4491-8790-5fc9ffa41107}</Project>
+      <Name>DMS.ApiConsumerManager</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DMS.UTILITY\DMS.UTILITY.csproj">
+      <Project>{bb326b50-deeb-4f26-829c-1f22f77dedf2}</Project>
+      <Name>DMS.UTILITY</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
